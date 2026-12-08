@@ -1,10 +1,10 @@
 # CoSAI Citation and External Impact
 
 > [!NOTE]
-> **Last updated: December 1, 2026**
+> **Last updated: December 8, 2026**
 > Snapshot generation date, not evidence that every discovery query completed.
-> **Discovery status: partial.** Current round: **11 of 14 configured queries completed**.
-> Last attempted: **2026-12-01T07:22:53.507590Z**. Last fully completed query round: **2026-11-24T03:05:37.668305Z**.
+> **Discovery status: complete.** Current round: **14 of 14 configured queries completed**.
+> Last attempted: **2026-12-08T05:28:51.897879Z**. Last fully completed query round: **2026-12-08T05:36:13.451922Z**.
 > Automated discovery does not re-verify existing sources in the verified registry.
 >
 > Configured refresh schedule: every Monday at **12:00 p.m. Eastern Time** (`America/New_York`).
@@ -21,7 +21,7 @@
 | Total citations | **146** | Those 98 publications create 146 citation relationships because some reference multiple CoSAI works. |
 | Type of use | **46 formal; 52 substantive** | Of the same 98 publications, 46 cite CoSAI formally and 52 discuss or apply its work. |
 | Organization-only mentions | **8 additional; 106 total** | Another 8 publications mention CoSAI without citing a specific work, bringing the overall total to 106. |
-| Unverified / uncertain findings | **40** | Automatically published discoveries; not included in verified publication or citation totals. |
+| Unverified / uncertain findings | **42** | Automatically published discoveries; not included in verified publication or citation totals. |
 
 Here, **external** means published outside CoSAI/OASIS-controlled channels; it does not imply that every publisher is unaffiliated with CoSAI.
 
@@ -216,10 +216,10 @@ Reviewed false positives, mirrors and duplicate publisher listings are excluded 
 
 ## Discovery and review status
 
-The discovery log contains **239 references**: **106 verified and counted**, **40 unverified / uncertain**, and **93 excluded as false positives, copied materials or duplicates**.
+The discovery log contains **241 references**: **106 verified and counted**, **42 unverified / uncertain**, and **93 excluded as false positives, copied materials or duplicates**.
 
 <details>
-<summary>View all 239 references</summary>
+<summary>View all 241 references</summary>
 
 | External reference | CoSAI works identified | Verification status |
 | --- | --- | --- |
@@ -387,7 +387,9 @@ The discovery log contains **239 references**: **106 verified and counted**, **4
 | [project-codeguard/rules: sources/core/codeguard-0-mcp-security.md](https://github.com/project-codeguard/rules/blob/036b66c1554f36a65d6f7a0bf3c8ff9804e0f998/sources/core/codeguard-0-mcp-security.md) | Model Context Protocol (MCP) Security | Excluded — CoSAI-associated Project CodeGuard repository reproduces its own first-party rule. |
 | [Red Hat Product Security: Secure Development skills](https://github.com/RedHatProductSecurity/prodsec-skills/blob/b55c6b9c3392645f62da59a447c29473c413e371/docs/secure-development-skills.md) | Project CodeGuard | Verified — included in totals |
 | [RedHatProductSecurity/prodsec-skills: docs/ge-core.md](https://github.com/RedHatProductSecurity/prodsec-skills/blob/b55c6b9c3392645f62da59a447c29473c413e371/docs/ge-core.md) | Project CodeGuard | Excluded — Additional Red Hat Product Security overview or individual skill duplicates the already-counted secure-development implementation. |
+| [RedHatProductSecurity/prodsec-skills: ge-core/input-validation-injection/SKILL.md](https://github.com/RedHatProductSecurity/prodsec-skills/blob/d7014af4efaeab0710fcb201a2022104717e086b/ge-core/input-validation-injection/SKILL.md) | Project CodeGuard | Unverified / uncertain — not counted as verified |
 | [RedHatProductSecurity/prodsec-skills: module/skills/algorithm-selection/SKILL.md](https://github.com/RedHatProductSecurity/prodsec-skills/blob/b55c6b9c3392645f62da59a447c29473c413e371/module/skills/algorithm-selection/SKILL.md) | Project CodeGuard | Excluded — Additional Red Hat Product Security overview or individual skill duplicates the already-counted secure-development implementation. |
+| [RedHatProductSecurity/prodsec-skills: module/skills/client-side-security/SKILL.md](https://github.com/RedHatProductSecurity/prodsec-skills/blob/d7014af4efaeab0710fcb201a2022104717e086b/module/skills/client-side-security/SKILL.md) | Project CodeGuard | Unverified / uncertain — not counted as verified |
 | [RedHatProductSecurity/prodsec-skills: module/skills/safe-c-functions/SKILL.md](https://github.com/RedHatProductSecurity/prodsec-skills/blob/b55c6b9c3392645f62da59a447c29473c413e371/module/skills/safe-c-functions/SKILL.md) | Project CodeGuard | Excluded — Additional Red Hat Product Security overview or individual skill duplicates the already-counted secure-development implementation. |
 | [RedHatProductSecurity/prodsec-skills: README.md](https://github.com/RedHatProductSecurity/prodsec-skills/blob/b55c6b9c3392645f62da59a447c29473c413e371/README.md) | Project CodeGuard | Excluded — Additional chapter or overview duplicates a publication already counted from the same book or product-security project. |
 | [Research Data Alliance: Artificial Intelligence and Data Visitation Working Group: System Security Assessment Plan Template](https://www.rd-alliance.org/groups/artificial-intelligence-and-data-visitation-aidv-wg/outputs/?output=211235) | AI Incident Response Framework | Verified — included in totals |
@@ -467,13 +469,13 @@ The discovery log contains **239 references**: **106 verified and counted**, **4
 
 ## Unverified / uncertain discoveries
 
-**Discovery status: partial.** Last attempted: **2026-12-01T07:22:53.507590Z**. Last fully completed query round: **2026-11-24T03:05:37.668305Z**.
+**Discovery status: complete.** Last attempted: **2026-12-08T05:28:51.897879Z**. Last fully completed query round: **2026-12-08T05:36:13.451922Z**.
 
-Current round: **11 of 14 configured queries completed**. Completed queries are checkpointed and partial rounds resume on the next run.
+Current round: **14 of 14 configured queries completed**. Completed queries are checkpointed and partial rounds resume on the next run.
 
 Completion means the configured, result-capped GitHub and Crossref queries finished; it does not mean exhaustive coverage of the web or all scholarly citations.
 
-There are **40 candidate references**, including retained findings from earlier attempts. These are automatically published as **unverified / uncertain** and are **not included** in verified totals. Only evidence-supported entries in [`sources.json`](sources.json) contribute to verified counts.
+There are **42 candidate references**, including retained findings from earlier attempts. These are automatically published as **unverified / uncertain** and are **not included** in verified totals. Only evidence-supported entries in [`sources.json`](sources.json) contribute to verified counts.
 
 <details>
 <summary>View 15 candidate references</summary>
@@ -493,13 +495,9 @@ There are **40 candidate references**, including retained findings from earlier 
 - [OWASP/AISVS](https://github.com/OWASP/AISVS/blob/55dc2203d861af14482b529c564f5b312134b165/1.01/research/chapters/C10-MCP-Security/C10-MCP-Security.md): Agentic Identity and Access Management.
 - [OWASP/AISVS](https://github.com/OWASP/AISVS/blob/55dc2203d861af14482b529c564f5b312134b165/1.01/research/chapters/C11-Adversarial-Robustness/C11-03-Model-Extraction-Defense.md): Agentic Identity and Access Management.
 - [OWASP/AISVS](https://github.com/OWASP/AISVS/blob/55dc2203d861af14482b529c564f5b312134b165/1.01/research/chapters/C12-Monitoring-and-Logging/C12-Monitoring-and-Logging.md): AI Incident Response Framework.
-- See [`discovered-candidates.json`](discovered-candidates.json) for all 40 candidates.
+- See [`discovered-candidates.json`](discovered-candidates.json) for all 42 candidates.
 
 </details>
-
-**Discovery warnings:**
-- github returned incomplete_results for Model Context Protocol (MCP) Security; partial matches saved and this query will resume.
-- github discovery for Establish Risks and Controls for the AI Supply Chain incomplete: github cannot run within the remaining discovery budget; next permitted request: 2026-12-01T07:54:55.058093Z
 
 ## Refresh and verification
 

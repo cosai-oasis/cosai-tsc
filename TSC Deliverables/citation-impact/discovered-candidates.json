@@ -1,24 +1,21 @@
 {
   "schema_version": 1,
   "query_plan": "b111bea6cb1fbf5c889a2a07f4ec1de8bac0ee00a4e015999811d803d1ed408f",
-  "last_refreshed": "2026-12-01",
-  "last_attempted": "2026-12-01T07:22:53.507590Z",
-  "last_completed": "2026-11-24T03:05:37.668305Z",
+  "last_refreshed": "2026-12-08",
+  "last_attempted": "2026-12-08T05:28:51.897879Z",
+  "last_completed": "2026-12-08T05:36:13.451922Z",
   "description": "Automatically published unverified / uncertain CoSAI references; not included in verified totals.",
   "discovery_enabled": true,
-  "discovery_status": "partial",
-  "discovery_health": "not_checked",
-  "discovery_warnings": [
-    "github returned incomplete_results for Model Context Protocol (MCP) Security; partial matches saved and this query will resume.",
-    "github discovery for Establish Risks and Controls for the AI Supply Chain incomplete: github cannot run within the remaining discovery budget; next permitted request: 2026-12-01T07:54:55.058093Z"
-  ],
+  "discovery_status": "complete",
+  "discovery_health": "passed",
+  "discovery_warnings": [],
   "query_coverage": {
-    "completed": 11,
+    "completed": 14,
     "total": 14,
     "round_started_at": "2026-12-01T07:22:53.507572Z",
     "per_provider": {
       "github": {
-        "completed": 8,
+        "completed": 11,
         "total": 11
       },
       "crossref": {
@@ -310,7 +307,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-08"
     },
     {
       "publisher": "latifo01/governance-brain",
@@ -324,7 +321,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-11-21"
+      "last_seen": "2026-12-08"
     },
     {
       "publisher": "latifo01/governance-brain",
@@ -369,7 +366,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-08"
     },
     {
       "publisher": "latifo01/governance-brain",
@@ -400,7 +397,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-08"
     },
     {
       "publisher": "peopleforrester/Unleash_an_Agent_Watch_It_Burn",
@@ -430,7 +427,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-08"
     },
     {
       "publisher": "416rehman/Guardrails",
@@ -528,7 +525,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-08"
     },
     {
       "publisher": "kevin-biot/obo-standard",
@@ -599,6 +596,34 @@
       "publisher_relationship": "Not established",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01"
+    },
+    {
+      "publisher": "RedHatProductSecurity/prodsec-skills",
+      "title": "ge-core/input-validation-injection/SKILL.md",
+      "url": "https://github.com/RedHatProductSecurity/prodsec-skills/blob/d7014af4efaeab0710fcb201a2022104717e086b/ge-core/input-validation-injection/SKILL.md",
+      "matched_works": [
+        "Project CodeGuard"
+      ],
+      "discovery_provider": "GitHub public code search",
+      "evidence": "general validation strategy. license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) metadata: origin: \"Adapted from CoSAI Project CodeGuard (https://github.com/cosai-oasis/project-codeguard)\" category: secure_development subcategory: web-security ---",
+      "status": "Unverified / uncertain — not counted as verified",
+      "publisher_relationship": "Known member-affiliated",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "publisher": "RedHatProductSecurity/prodsec-skills",
+      "title": "module/skills/client-side-security/SKILL.md",
+      "url": "https://github.com/RedHatProductSecurity/prodsec-skills/blob/d7014af4efaeab0710fcb201a2022104717e086b/module/skills/client-side-security/SKILL.md",
+      "matched_works": [
+        "Project CodeGuard"
+      ],
+      "discovery_provider": "GitHub public code search",
+      "evidence": "user input, renders HTML, sets cookies, or loads third-party scripts. Covers XSS, CSRF, CSP, clickjacking, XS-Leaks, and HTTP security headers. license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) origin: Adapted from CoSAI Project CodeGuard (https://github.com/cosai-oasis/project-codeguard) category: \"sec",
+      "status": "Unverified / uncertain — not counted as verified",
+      "publisher_relationship": "Known member-affiliated",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
     }
   ]
 }
