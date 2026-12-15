@@ -1,10 +1,10 @@
 # CoSAI Citation and External Impact
 
 > [!NOTE]
-> **Last updated: December 8, 2026**
+> **Last updated: December 15, 2026**
 > Snapshot generation date, not evidence that every discovery query completed.
-> **Discovery status: complete.** Current round: **14 of 14 configured queries completed**.
-> Last attempted: **2026-12-08T05:28:51.897879Z**. Last fully completed query round: **2026-12-08T05:36:13.451922Z**.
+> **Discovery status: partial.** Current round: **3 of 14 configured queries completed**.
+> Last attempted: **2026-12-15T13:10:37.662590Z**. Last fully completed query round: **2026-12-08T05:36:13.451922Z**.
 > Automated discovery does not re-verify existing sources in the verified registry.
 >
 > Configured refresh schedule: every Monday at **12:00 p.m. Eastern Time** (`America/New_York`).
@@ -21,7 +21,7 @@
 | Total citations | **146** | Those 98 publications create 146 citation relationships because some reference multiple CoSAI works. |
 | Type of use | **46 formal; 52 substantive** | Of the same 98 publications, 46 cite CoSAI formally and 52 discuss or apply its work. |
 | Organization-only mentions | **8 additional; 106 total** | Another 8 publications mention CoSAI without citing a specific work, bringing the overall total to 106. |
-| Unverified / uncertain findings | **42** | Automatically published discoveries; not included in verified publication or citation totals. |
+| Unverified / uncertain findings | **43** | Automatically published discoveries; not included in verified publication or citation totals. |
 
 Here, **external** means published outside CoSAI/OASIS-controlled channels; it does not imply that every publisher is unaffiliated with CoSAI.
 
@@ -216,14 +216,15 @@ Reviewed false positives, mirrors and duplicate publisher listings are excluded 
 
 ## Discovery and review status
 
-The discovery log contains **241 references**: **106 verified and counted**, **42 unverified / uncertain**, and **93 excluded as false positives, copied materials or duplicates**.
+The discovery log contains **242 references**: **106 verified and counted**, **43 unverified / uncertain**, and **93 excluded as false positives, copied materials or duplicates**.
 
 <details>
-<summary>View all 241 references</summary>
+<summary>View all 242 references</summary>
 
 | External reference | CoSAI works identified | Verification status |
 | --- | --- | --- |
 | [416rehman/Guardrails: docs/references/research/h06-standards-regulation-sweep.md](https://github.com/416rehman/Guardrails/blob/7d2de579fead1aacd193b66a97348d8096363f80/docs/references/research/h06-standards-regulation-sweep.md) | The Future of Agentic Security: From Chatbots to Autonomous Swarms | Unverified / uncertain — not counted as verified |
+| [actions-marketplace-validations/sattyamjjain_agent-audit-kit: docs/coverage/cosai-mcp-threats.md](https://github.com/actions-marketplace-validations/sattyamjjain_agent-audit-kit/blob/b9935c4f8912ed70b3ca9ed6c7b5df1d5cc0afad/docs/coverage/cosai-mcp-threats.md) | Model Context Protocol (MCP) Security | Unverified / uncertain — not counted as verified |
 | [Adversa AI / SecureClaw: SecureClaw](https://github.com/adversa-ai/secureclaw/blob/bf17e2b3deb989e348b3a98080e33a7047e90ac3/README.md) | Principles for Secure-by-Design Agentic Systems | Verified — included in totals |
 | [adversa-ai/secureclaw: secureclaw/README.md](https://github.com/adversa-ai/secureclaw/blob/bf17e2b3deb989e348b3a98080e33a7047e90ac3/secureclaw/README.md) | Principles for Secure-by-Design Agentic Systems | Excluded — Nested package README substantially duplicates the already-counted SecureClaw publication. |
 | [agbruneau/Agentique: 2 - Compendium/Livre III/24-passage-echelle-entreprise.md](https://github.com/agbruneau/Agentique/blob/1e920ff2be706b2caaa58d20b1f7f0fce58af867/2%20-%20Compendium/Livre%20III/24-passage-echelle-entreprise.md) | AI Incident Response Framework | Excluded — Chapter duplicates the CoSAI citations already represented by the same French-language compendium’s consolidated bibliography. |
@@ -469,13 +470,13 @@ The discovery log contains **241 references**: **106 verified and counted**, **4
 
 ## Unverified / uncertain discoveries
 
-**Discovery status: complete.** Last attempted: **2026-12-08T05:28:51.897879Z**. Last fully completed query round: **2026-12-08T05:36:13.451922Z**.
+**Discovery status: partial.** Last attempted: **2026-12-15T13:10:37.662590Z**. Last fully completed query round: **2026-12-08T05:36:13.451922Z**.
 
-Current round: **14 of 14 configured queries completed**. Completed queries are checkpointed and partial rounds resume on the next run.
+Current round: **3 of 14 configured queries completed**. Completed queries are checkpointed and partial rounds resume on the next run.
 
 Completion means the configured, result-capped GitHub and Crossref queries finished; it does not mean exhaustive coverage of the web or all scholarly citations.
 
-There are **42 candidate references**, including retained findings from earlier attempts. These are automatically published as **unverified / uncertain** and are **not included** in verified totals. Only evidence-supported entries in [`sources.json`](sources.json) contribute to verified counts.
+There are **43 candidate references**, including retained findings from earlier attempts. These are automatically published as **unverified / uncertain** and are **not included** in verified totals. Only evidence-supported entries in [`sources.json`](sources.json) contribute to verified counts.
 
 <details>
 <summary>View 15 candidate references</summary>
@@ -495,9 +496,13 @@ There are **42 candidate references**, including retained findings from earlier 
 - [OWASP/AISVS](https://github.com/OWASP/AISVS/blob/55dc2203d861af14482b529c564f5b312134b165/1.01/research/chapters/C10-MCP-Security/C10-MCP-Security.md): Agentic Identity and Access Management.
 - [OWASP/AISVS](https://github.com/OWASP/AISVS/blob/55dc2203d861af14482b529c564f5b312134b165/1.01/research/chapters/C11-Adversarial-Robustness/C11-03-Model-Extraction-Defense.md): Agentic Identity and Access Management.
 - [OWASP/AISVS](https://github.com/OWASP/AISVS/blob/55dc2203d861af14482b529c564f5b312134b165/1.01/research/chapters/C12-Monitoring-and-Logging/C12-Monitoring-and-Logging.md): AI Incident Response Framework.
-- See [`discovered-candidates.json`](discovered-candidates.json) for all 42 candidates.
+- See [`discovered-candidates.json`](discovered-candidates.json) for all 43 candidates.
 
 </details>
+
+**Discovery warnings:**
+- github returned incomplete_results for Model Context Protocol (MCP) Security; partial matches saved and this query will resume.
+- github discovery for Principles for Secure-by-Design Agentic Systems incomplete: github exhausted five attempts; query and retry time saved for the next invocation
 
 ## Refresh and verification
 

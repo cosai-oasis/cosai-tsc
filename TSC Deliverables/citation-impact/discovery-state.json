@@ -1,37 +1,29 @@
 {
   "schema_version": 1,
   "query_plan": "b111bea6cb1fbf5c889a2a07f4ec1de8bac0ee00a4e015999811d803d1ed408f",
-  "round_started_at": "2026-12-01T07:22:53.507572Z",
-  "round_completed_at": "2026-12-08T05:36:13.451922Z",
+  "round_started_at": "2026-12-15T13:04:33.786496Z",
+  "round_completed_at": null,
   "completed_queries": [
-    "github:Principles for Secure-by-Design Agentic Systems",
-    "github:AI Incident Response Framework",
-    "github:CoSAI Risk Map",
-    "github:Signing ML Artifacts",
-    "github:Agentic Identity and Access Management",
-    "github:AI Shared Responsibility Framework",
-    "github:Preparing Defenders of AI Systems",
-    "github:The Future of Agentic Security: From Chatbots to Autonomous Swarms",
     "crossref:Coalition for Secure AI",
     "crossref:CoSAI agentic security",
-    "crossref:CoSAI Model Context Protocol",
-    "github:Model Context Protocol (MCP) Security",
-    "github:Establish Risks and Controls for the AI Supply Chain",
-    "github:Project CodeGuard"
+    "crossref:CoSAI Model Context Protocol"
   ],
-  "last_attempted": "2026-12-08T05:28:51.897879Z",
+  "last_attempted": "2026-12-15T13:10:37.662590Z",
   "last_completed": "2026-12-08T05:36:13.451922Z",
   "providers": {
     "github": {
-      "next_retry_at": null,
-      "last_request_at": "2026-12-08T05:36:12.604713Z"
+      "next_retry_at": "2026-12-15T13:29:59.720139Z",
+      "last_request_at": "2026-12-15T13:17:44.442342Z"
     },
     "crossref": {
-      "last_request_at": "2026-12-01T07:42:44.669735Z",
+      "last_request_at": "2026-12-15T13:06:38.419098Z",
       "next_retry_at": null
     }
   },
-  "query_warnings": {},
+  "query_warnings": {
+    "github:Model Context Protocol (MCP) Security": "github returned incomplete_results for Model Context Protocol (MCP) Security; partial matches saved and this query will resume.",
+    "github:Principles for Secure-by-Design Agentic Systems": "github discovery for Principles for Secure-by-Design Agentic Systems incomplete: github exhausted five attempts; query and retry time saved for the next invocation"
+  },
   "candidates": [
     {
       "publisher": "Divyansh2602/aegismesh",
@@ -435,7 +427,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-15"
     },
     {
       "publisher": "416rehman/Guardrails",
@@ -533,7 +525,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-15"
     },
     {
       "publisher": "kevin-biot/obo-standard",
@@ -632,24 +624,27 @@
       "publisher_relationship": "Known member-affiliated",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08"
+    },
+    {
+      "publisher": "actions-marketplace-validations/sattyamjjain_agent-audit-kit",
+      "title": "docs/coverage/cosai-mcp-threats.md",
+      "url": "https://github.com/actions-marketplace-validations/sattyamjjain_agent-audit-kit/blob/b9935c4f8912ed70b3ca9ed6c7b5df1d5cc0afad/docs/coverage/cosai-mcp-threats.md",
+      "matched_works": [
+        "Model Context Protocol (MCP) Security"
+      ],
+      "discovery_provider": "GitHub public code search",
+      "evidence": "What AAK does not do, and what it offers instead: [out-of-scope register](./out-of-scope.md). CoSAI, *Model Context Protocol (MCP) Security*, version **2.0 (updated 2026-08-12)**, threats MCP-T1 to MCP-T12 as [the whitepaper](https://github.com/cosai-oasis/ws4-secure-design-agentic-systems/blob/62e75fd45c45c473db3b00b8",
+      "status": "Unverified / uncertain — not counted as verified",
+      "publisher_relationship": "Not established",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
     }
   ],
-  "updated_at": "2026-12-08T05:36:13.457859Z",
+  "updated_at": "2026-12-15T13:17:44.728668Z",
   "round_result_counts": {
-    "github:Principles for Secure-by-Design Agentic Systems": 10,
-    "github:AI Incident Response Framework": 10,
-    "github:CoSAI Risk Map": 10,
-    "github:Signing ML Artifacts": 10,
-    "github:Agentic Identity and Access Management": 10,
-    "github:AI Shared Responsibility Framework": 10,
-    "github:Preparing Defenders of AI Systems": 10,
-    "github:The Future of Agentic Security: From Chatbots to Autonomous Swarms": 10,
     "crossref:Coalition for Secure AI": 10,
     "crossref:CoSAI agentic security": 10,
-    "crossref:CoSAI Model Context Protocol": 10,
-    "github:Model Context Protocol (MCP) Security": 10,
-    "github:Establish Risks and Controls for the AI Supply Chain": 10,
-    "github:Project CodeGuard": 10
+    "crossref:CoSAI Model Context Protocol": 10
   },
   "last_round_result_counts": {
     "github:Principles for Secure-by-Design Agentic Systems": 10,
