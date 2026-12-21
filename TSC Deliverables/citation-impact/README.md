@@ -1,10 +1,10 @@
 # CoSAI Citation and External Impact
 
 > [!NOTE]
-> **Last updated: December 15, 2026**
+> **Last updated: December 21, 2026**
 > Snapshot generation date, not evidence that every discovery query completed.
-> **Discovery status: partial.** Current round: **3 of 14 configured queries completed**.
-> Last attempted: **2026-12-15T13:10:37.662590Z**. Last fully completed query round: **2026-12-08T05:36:13.451922Z**.
+> **Discovery status: partial.** Current round: **12 of 14 configured queries completed**.
+> Last attempted: **2026-12-21T23:38:54.386919Z**. Last fully completed query round: **2026-12-08T05:36:13.451922Z**.
 > Automated discovery does not re-verify existing sources in the verified registry.
 >
 > Configured refresh schedule: every Monday at **12:00 p.m. Eastern Time** (`America/New_York`).
@@ -21,7 +21,7 @@
 | Total citations | **146** | Those 98 publications create 146 citation relationships because some reference multiple CoSAI works. |
 | Type of use | **46 formal; 52 substantive** | Of the same 98 publications, 46 cite CoSAI formally and 52 discuss or apply its work. |
 | Organization-only mentions | **8 additional; 106 total** | Another 8 publications mention CoSAI without citing a specific work, bringing the overall total to 106. |
-| Unverified / uncertain findings | **43** | Automatically published discoveries; not included in verified publication or citation totals. |
+| Unverified / uncertain findings | **46** | Automatically published discoveries; not included in verified publication or citation totals. |
 
 Here, **external** means published outside CoSAI/OASIS-controlled channels; it does not imply that every publisher is unaffiliated with CoSAI.
 
@@ -216,10 +216,10 @@ Reviewed false positives, mirrors and duplicate publisher listings are excluded 
 
 ## Discovery and review status
 
-The discovery log contains **242 references**: **106 verified and counted**, **43 unverified / uncertain**, and **93 excluded as false positives, copied materials or duplicates**.
+The discovery log contains **245 references**: **106 verified and counted**, **46 unverified / uncertain**, and **93 excluded as false positives, copied materials or duplicates**.
 
 <details>
-<summary>View all 242 references</summary>
+<summary>View all 245 references</summary>
 
 | External reference | CoSAI works identified | Verification status |
 | --- | --- | --- |
@@ -268,6 +268,7 @@ The discovery log contains **242 references**: **106 verified and counted**, **4
 | [App Defense Alliance: App Defense Alliance AI Tool Testing Guide](https://github.com/appdefensealliance/ASA-WG/blob/0e5f36db71f7315796eca10dfd6a35d62f446ed8/AI%20Profile/AI%20Tool%20Testing%20Guide.md) | Model Context Protocol (MCP) Security | Verified — included in totals |
 | [Arnon-hs/open-source: orchestration/cosai-oasis-project-codeguard.md](https://github.com/Arnon-hs/open-source/blob/53faccc2058511f66f2fb72b4cd094e9802476b8/orchestration/cosai-oasis-project-codeguard.md) | Project CodeGuard | Excluded — Automated repository-directory entry reproduces first-party Project CodeGuard metadata; not a separately authored citation. |
 | [ArogyaReddy/https-github.com-FlorianBruniaux-claude-code-ultimate-guide: guide/security/security-hardening.md](https://github.com/ArogyaReddy/https-github.com-FlorianBruniaux-claude-code-ultimate-guide/blob/bc250d4da70875fca3230297993657c7ddabfd6c/guide/security/security-hardening.md) | AI Incident Response Framework | Excluded — Unattributed reproduction of the already-counted Claude Code Ultimate Guide. |
+| [atlas-ignota/Atlas-Research-Library: sources/AI security and control/2026-10-17/CoSAI AI Incident Response Framework.md](https://github.com/atlas-ignota/Atlas-Research-Library/blob/bb6556d03673d7f96c8037e34ce337591ccf9c1b/sources/AI%20security%20and%20control/2026-10-17/CoSAI%20AI%20Incident%20Response%20Framework.md) | AI Incident Response Framework | Unverified / uncertain — not counted as verified |
 | [AUFAIT research questions: Research Questions](https://storage.googleapis.com/fs-aufait-public/research-questions.html) | Signing ML Artifacts | Verified — included in totals |
 | [Awesome AI Security / Otto Sulin: Awesome AI Security (!(Awesome)(https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg))(https://github.com/sindresorhus/awesome) (!(Track Awesome List)(https://www.trackawesomelist.com/badge.svg))(https://www.trackawesomelist.com/ottosulin/awesome-ai-security)](https://github.com/ottosulin/awesome-ai-security/blob/95acd3a85aa2e763fcee751fafa136e461103a6f/README.md) | Project CodeGuard | Verified — included in totals |
 | [Awesome AI Security / Tal Eliyahu: Awesome AI Security !(Awesome)(https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/TalEliyahu/Awesome-AI-Security/blob/944b0e52f535d13d5b543fddd9bd3b895aa6de1b/README.md) | Preparing Defenders of AI Systems | Verified — included in totals |
@@ -301,6 +302,7 @@ The discovery log contains **242 references**: **106 verified and counted**, **4
 | [DigiDAI: The First Minute After an HR Agent Goes Out of Bounds](https://digidai.github.io/2026/05/03/agent-quarantine-layer-hr-ai-control-plane/) | Agentic Identity and Access Management | Verified — included in totals |
 | [Divyansh2602/aegismesh: docs/SPEC.md](https://github.com/Divyansh2602/aegismesh/blob/9e976842b9713fb0cdc9bcc703c6d6f6812517ed/docs/SPEC.md) | Agentic Identity and Access Management | Unverified / uncertain — not counted as verified |
 | [Divyansh2602/aegismesh: docs/THREAT_MODEL.md](https://github.com/Divyansh2602/aegismesh/blob/9e976842b9713fb0cdc9bcc703c6d6f6812517ed/docs/THREAT_MODEL.md) | Agentic Identity and Access Management | Unverified / uncertain — not counted as verified |
+| [DovAmir/awesome-design-patterns: README.md](https://github.com/DovAmir/awesome-design-patterns/blob/f7331ab1970176c3e8fcdbb346fef1da60eccde8/README.md) | Model Context Protocol (MCP) Security | Unverified / uncertain — not counted as verified |
 | [Elite588/Hacker: ai/ai-security/ai_security_tools.md](https://github.com/Elite588/Hacker/blob/d83d38b2b7f035e7e60bf8ab69b6e4996fd07b3d/ai/ai-security/ai_security_tools.md) | CoSAI Risk Map | Unverified / uncertain — not counted as verified |
 | [felipeds-cdc/Docs-Ethical-Hacking: ai-research/ai-research/model_security_testing.md](https://github.com/felipeds-cdc/Docs-Ethical-Hacking/blob/2644e10e707363fd064b1c9b36f8b0aaee883b6f/ai-research/ai-research/model_security_testing.md) | CoSAI Risk Map | Excluded — Personal resource list reproduces material already covered by the original CoSAI training source. |
 | [Fundación CTIC AI Coding Tools Course: **The Architectures of Autonomy: A Comparative. Analysis of Agentic. Software. Engineering. Environments**](https://github.com/fundacionctic/ai-coding-tools-course/blob/83e7f084ed739cefc9ef69b5dee5bc945e225c7d/research/foundations/agentic-ide-tools-comparison.md) | Principles for Secure-by-Design Agentic Systems | Verified — included in totals |
@@ -330,6 +332,7 @@ The discovery log contains **242 references**: **106 verified and counted**, **4
 | [jacobdjwilson/awesome-annual-security-reports: Markdown Conversions/2025/HiddenLayer-AI-Threat-Landscape-Report-2025.md](https://github.com/jacobdjwilson/awesome-annual-security-reports/blob/f3f40eda507388dbe7c6f1de07df68983913003c/Markdown%20Conversions/2025/HiddenLayer-AI-Threat-Landscape-Report-2025.md) | Principles for Secure-by-Design Agentic Systems | Excluded — Third-party reproduction of the already-counted HiddenLayer 2025 report. |
 | [jadenstock/deep-researcher: runs/20260518T222827-11dd2f2e/report.md](https://github.com/jadenstock/deep-researcher/blob/ef2b149f74053284fc58048b2f3cb810868a131e/runs/20260518T222827-11dd2f2e/report.md) | Agentic Identity and Access Management | Excluded — Ephemeral generated research run, not a stable independent publication. |
 | [jessepike/agf: research/2026-10/06-new-frameworks-and-competitors.md](https://github.com/jessepike/agf/blob/752ebe49e7f685d7bfb3f2d3120dee83cab389ae/research/2026-10/06-new-frameworks-and-competitors.md) | The Future of Agentic Security: From Chatbots to Autonomous Swarms | Unverified / uncertain — not counted as verified |
+| [johndfowler/deepsec-skill: public/specimens/deepsec-skill-self-scan.md](https://github.com/johndfowler/deepsec-skill/blob/e9b2cf56861aa2250febee41a255f171441593bc/public/specimens/deepsec-skill-self-scan.md) | The Future of Agentic Security: From Chatbots to Autonomous Swarms | Unverified / uncertain — not counted as verified |
 | [JonathanCGill/airuntimesecurity.io: docs/changelog.md](https://github.com/JonathanCGill/airuntimesecurity.io/blob/5bb2bcac154c48ab5d0e39065f791c1773b4b1c8/docs/changelog.md) | Principles for Secure-by-Design Agentic Systems | Excluded — Changelog duplicates the substantive CoSAI alignment already counted from the same publisher’s references document. |
 | [kevin-biot/obo-standard: CHANGELOG.md](https://github.com/kevin-biot/obo-standard/blob/7e1d446f7692f2a8f2f55fc0ba95741baabfdf31/CHANGELOG.md) | Agentic Identity and Access Management | Unverified / uncertain — not counted as verified |
 | [kevin-biot/obo-standard: docs/COSAI-COMPOSITION.md](https://github.com/kevin-biot/obo-standard/blob/7e1d446f7692f2a8f2f55fc0ba95741baabfdf31/docs/COSAI-COMPOSITION.md) | Agentic Identity and Access Management | Unverified / uncertain — not counted as verified |
@@ -470,13 +473,13 @@ The discovery log contains **242 references**: **106 verified and counted**, **4
 
 ## Unverified / uncertain discoveries
 
-**Discovery status: partial.** Last attempted: **2026-12-15T13:10:37.662590Z**. Last fully completed query round: **2026-12-08T05:36:13.451922Z**.
+**Discovery status: partial.** Last attempted: **2026-12-21T23:38:54.386919Z**. Last fully completed query round: **2026-12-08T05:36:13.451922Z**.
 
-Current round: **3 of 14 configured queries completed**. Completed queries are checkpointed and partial rounds resume on the next run.
+Current round: **12 of 14 configured queries completed**. Completed queries are checkpointed and partial rounds resume on the next run.
 
 Completion means the configured, result-capped GitHub and Crossref queries finished; it does not mean exhaustive coverage of the web or all scholarly citations.
 
-There are **43 candidate references**, including retained findings from earlier attempts. These are automatically published as **unverified / uncertain** and are **not included** in verified totals. Only evidence-supported entries in [`sources.json`](sources.json) contribute to verified counts.
+There are **46 candidate references**, including retained findings from earlier attempts. These are automatically published as **unverified / uncertain** and are **not included** in verified totals. Only evidence-supported entries in [`sources.json`](sources.json) contribute to verified counts.
 
 <details>
 <summary>View 15 candidate references</summary>
@@ -496,13 +499,12 @@ There are **43 candidate references**, including retained findings from earlier 
 - [OWASP/AISVS](https://github.com/OWASP/AISVS/blob/55dc2203d861af14482b529c564f5b312134b165/1.01/research/chapters/C10-MCP-Security/C10-MCP-Security.md): Agentic Identity and Access Management.
 - [OWASP/AISVS](https://github.com/OWASP/AISVS/blob/55dc2203d861af14482b529c564f5b312134b165/1.01/research/chapters/C11-Adversarial-Robustness/C11-03-Model-Extraction-Defense.md): Agentic Identity and Access Management.
 - [OWASP/AISVS](https://github.com/OWASP/AISVS/blob/55dc2203d861af14482b529c564f5b312134b165/1.01/research/chapters/C12-Monitoring-and-Logging/C12-Monitoring-and-Logging.md): AI Incident Response Framework.
-- See [`discovered-candidates.json`](discovered-candidates.json) for all 43 candidates.
+- See [`discovered-candidates.json`](discovered-candidates.json) for all 46 candidates.
 
 </details>
 
 **Discovery warnings:**
-- github returned incomplete_results for Model Context Protocol (MCP) Security; partial matches saved and this query will resume.
-- github discovery for Principles for Secure-by-Design Agentic Systems incomplete: github exhausted five attempts; query and retry time saved for the next invocation
+- github discovery for Establish Risks and Controls for the AI Supply Chain incomplete: github cannot run within the remaining discovery budget; next permitted request: 2026-12-21T23:39:25.275865Z
 
 ## Refresh and verification
 

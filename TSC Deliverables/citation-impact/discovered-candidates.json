@@ -1,24 +1,23 @@
 {
   "schema_version": 1,
   "query_plan": "b111bea6cb1fbf5c889a2a07f4ec1de8bac0ee00a4e015999811d803d1ed408f",
-  "last_refreshed": "2026-12-15",
-  "last_attempted": "2026-12-15T13:10:37.662590Z",
+  "last_refreshed": "2026-12-21",
+  "last_attempted": "2026-12-21T23:38:54.386919Z",
   "last_completed": "2026-12-08T05:36:13.451922Z",
   "description": "Automatically published unverified / uncertain CoSAI references; not included in verified totals.",
   "discovery_enabled": true,
   "discovery_status": "partial",
   "discovery_health": "not_checked",
   "discovery_warnings": [
-    "github returned incomplete_results for Model Context Protocol (MCP) Security; partial matches saved and this query will resume.",
-    "github discovery for Principles for Secure-by-Design Agentic Systems incomplete: github exhausted five attempts; query and retry time saved for the next invocation"
+    "github discovery for Establish Risks and Controls for the AI Supply Chain incomplete: github cannot run within the remaining discovery budget; next permitted request: 2026-12-21T23:39:25.275865Z"
   ],
   "query_coverage": {
-    "completed": 3,
+    "completed": 12,
     "total": 14,
     "round_started_at": "2026-12-15T13:04:33.786496Z",
     "per_provider": {
       "github": {
-        "completed": 0,
+        "completed": 9,
         "total": 11
       },
       "crossref": {
@@ -40,7 +39,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-21"
     },
     {
       "publisher": "Divyansh2602/aegismesh",
@@ -54,7 +53,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-21"
     },
     {
       "publisher": "Elite588/Hacker",
@@ -153,7 +152,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-21"
     },
     {
       "publisher": "depalmar/ai-dfir-toolkit",
@@ -167,7 +166,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-21"
     },
     {
       "publisher": "kimyennguyenthikimyen87-ops/Nguyenthikimyen-",
@@ -251,7 +250,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-21"
     },
     {
       "publisher": "billbrietstout/ai-shared-responsibility",
@@ -279,7 +278,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-21"
     },
     {
       "publisher": "latifo01/governance-brain",
@@ -293,7 +292,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-21"
     },
     {
       "publisher": "latifo01/governance-brain",
@@ -310,7 +309,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-21"
     },
     {
       "publisher": "latifo01/governance-brain",
@@ -338,7 +337,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-21"
     },
     {
       "publisher": "latifo01/governance-brain",
@@ -352,7 +351,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-21"
     },
     {
       "publisher": "latifo01/governance-brain",
@@ -369,7 +368,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-21"
     },
     {
       "publisher": "latifo01/governance-brain",
@@ -383,7 +382,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-21"
     },
     {
       "publisher": "latifo01/governance-brain",
@@ -400,7 +399,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-21"
     },
     {
       "publisher": "peopleforrester/Unleash_an_Agent_Watch_It_Burn",
@@ -430,7 +429,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-21"
     },
     {
       "publisher": "416rehman/Guardrails",
@@ -486,7 +485,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-21"
     },
     {
       "publisher": "billbrietstout/ai-shared-responsibility",
@@ -500,7 +499,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-21"
     },
     {
       "publisher": "billbrietstout/ai-shared-responsibility",
@@ -514,7 +513,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-21"
     },
     {
       "publisher": "cheaper-inference/OmniRoute",
@@ -542,7 +541,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-21"
     },
     {
       "publisher": "kevin-biot/obo-standard",
@@ -556,7 +555,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-21"
     },
     {
       "publisher": "santosomar/AI-agents-for-cybersecurity",
@@ -584,7 +583,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-21"
     },
     {
       "publisher": "jessepike/agf",
@@ -598,7 +597,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-21"
     },
     {
       "publisher": "RedHatProductSecurity/prodsec-skills",
@@ -640,7 +639,49 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-21"
+    },
+    {
+      "publisher": "DovAmir/awesome-design-patterns",
+      "title": "README.md",
+      "url": "https://github.com/DovAmir/awesome-design-patterns/blob/f7331ab1970176c3e8fcdbb346fef1da60eccde8/README.md",
+      "matched_works": [
+        "Model Context Protocol (MCP) Security"
+      ],
+      "discovery_provider": "GitHub public code search",
+      "evidence": "- [Writing Effective Tools for Agents](https://www.anthropic.com/engineering/writing-tools-for-agents) - Anthropic's principles for designing, evaluating and refining tools that agents call. `guide` `2025` - ⭐ [MCP Architecture Overview](https://modelcontextprotocol.io/docs/learn/architecture) - Official explanation of",
+      "status": "Unverified / uncertain — not counted as verified",
+      "publisher_relationship": "Not established",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "publisher": "atlas-ignota/Atlas-Research-Library",
+      "title": "sources/AI security and control/2026-10-17/CoSAI AI Incident Response Framework.md",
+      "url": "https://github.com/atlas-ignota/Atlas-Research-Library/blob/bb6556d03673d7f96c8037e34ce337591ccf9c1b/sources/AI security and control/2026-10-17/CoSAI AI Incident Response Framework.md",
+      "matched_works": [
+        "AI Incident Response Framework"
+      ],
+      "discovery_provider": "GitHub public code search",
+      "evidence": "kind: \"report\" title: \"AI Incident Response Framework, V1.0\" author: [\"Coalition for Secure AI, Workstream 2: Preparing Defenders for a Changing Cybersecurity Landscape\"] publisher: \"OASIS Open / Coalition for Secure AI\" link: \"https://github.com/cosai-oasis/ws2-defenders/blob/main/incident-response/AI-Incident-Respons",
+      "status": "Unverified / uncertain — not counted as verified",
+      "publisher_relationship": "Not established",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "publisher": "johndfowler/deepsec-skill",
+      "title": "public/specimens/deepsec-skill-self-scan.md",
+      "url": "https://github.com/johndfowler/deepsec-skill/blob/e9b2cf56861aa2250febee41a255f171441593bc/public/specimens/deepsec-skill-self-scan.md",
+      "matched_works": [
+        "The Future of Agentic Security: From Chatbots to Autonomous Swarms"
+      ],
+      "discovery_provider": "GitHub public code search",
+      "evidence": "Outcome 3 is unlikely; outcomes 1 and 2 are both useful. Either way, the specimen produces evidence. The publishing-surface threat model is also genuinely new in 2026. The OWASP Agentic Skills Top 10 (project, GitHub) named AST01 (malicious-skill registry attacks) in Q1 2026; Snyk's *\"From SKILL.md to Shell Access in T",
+      "status": "Unverified / uncertain — not counted as verified",
+      "publisher_relationship": "Not established",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
     }
   ]
 }
