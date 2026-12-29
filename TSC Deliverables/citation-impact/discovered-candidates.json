@@ -1,23 +1,21 @@
 {
   "schema_version": 1,
   "query_plan": "b111bea6cb1fbf5c889a2a07f4ec1de8bac0ee00a4e015999811d803d1ed408f",
-  "last_refreshed": "2026-12-21",
-  "last_attempted": "2026-12-21T23:38:54.386919Z",
-  "last_completed": "2026-12-08T05:36:13.451922Z",
+  "last_refreshed": "2026-12-28",
+  "last_attempted": "2026-12-29T00:49:01.607192Z",
+  "last_completed": "2026-12-29T00:49:31.903911Z",
   "description": "Automatically published unverified / uncertain CoSAI references; not included in verified totals.",
   "discovery_enabled": true,
-  "discovery_status": "partial",
-  "discovery_health": "not_checked",
-  "discovery_warnings": [
-    "github discovery for Establish Risks and Controls for the AI Supply Chain incomplete: github cannot run within the remaining discovery budget; next permitted request: 2026-12-21T23:39:25.275865Z"
-  ],
+  "discovery_status": "complete",
+  "discovery_health": "passed",
+  "discovery_warnings": [],
   "query_coverage": {
-    "completed": 12,
+    "completed": 14,
     "total": 14,
     "round_started_at": "2026-12-15T13:04:33.786496Z",
     "per_provider": {
       "github": {
-        "completed": 9,
+        "completed": 11,
         "total": 11
       },
       "crossref": {
@@ -309,7 +307,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-28"
     },
     {
       "publisher": "latifo01/governance-brain",
@@ -323,7 +321,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-28"
     },
     {
       "publisher": "latifo01/governance-brain",
@@ -368,7 +366,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-28"
     },
     {
       "publisher": "latifo01/governance-brain",
@@ -399,7 +397,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-28"
     },
     {
       "publisher": "peopleforrester/Unleash_an_Agent_Watch_It_Burn",
@@ -611,7 +609,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Known member-affiliated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-28"
     },
     {
       "publisher": "RedHatProductSecurity/prodsec-skills",
@@ -625,7 +623,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Known member-affiliated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-28"
     },
     {
       "publisher": "actions-marketplace-validations/sattyamjjain_agent-audit-kit",

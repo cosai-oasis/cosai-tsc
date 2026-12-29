@@ -2,7 +2,7 @@
   "schema_version": 1,
   "query_plan": "b111bea6cb1fbf5c889a2a07f4ec1de8bac0ee00a4e015999811d803d1ed408f",
   "round_started_at": "2026-12-15T13:04:33.786496Z",
-  "round_completed_at": null,
+  "round_completed_at": "2026-12-29T00:49:31.903911Z",
   "completed_queries": [
     "crossref:Coalition for Secure AI",
     "crossref:CoSAI agentic security",
@@ -15,23 +15,23 @@
     "github:Agentic Identity and Access Management",
     "github:AI Shared Responsibility Framework",
     "github:Preparing Defenders of AI Systems",
-    "github:The Future of Agentic Security: From Chatbots to Autonomous Swarms"
+    "github:The Future of Agentic Security: From Chatbots to Autonomous Swarms",
+    "github:Establish Risks and Controls for the AI Supply Chain",
+    "github:Project CodeGuard"
   ],
-  "last_attempted": "2026-12-21T23:38:54.386919Z",
-  "last_completed": "2026-12-08T05:36:13.451922Z",
+  "last_attempted": "2026-12-29T00:49:01.607192Z",
+  "last_completed": "2026-12-29T00:49:31.903911Z",
   "providers": {
     "github": {
-      "next_retry_at": "2026-12-21T23:39:25.275865Z",
-      "last_request_at": "2026-12-21T23:37:54.127882Z"
+      "next_retry_at": null,
+      "last_request_at": "2026-12-29T00:49:30.897278Z"
     },
     "crossref": {
       "last_request_at": "2026-12-15T13:06:38.419098Z",
       "next_retry_at": null
     }
   },
-  "query_warnings": {
-    "github:Establish Risks and Controls for the AI Supply Chain": "github discovery for Establish Risks and Controls for the AI Supply Chain incomplete: github cannot run within the remaining discovery budget; next permitted request: 2026-12-21T23:39:25.275865Z"
-  },
+  "query_warnings": {},
   "candidates": [
     {
       "publisher": "Divyansh2602/aegismesh",
@@ -315,7 +315,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-28"
     },
     {
       "publisher": "latifo01/governance-brain",
@@ -329,7 +329,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-28"
     },
     {
       "publisher": "latifo01/governance-brain",
@@ -374,7 +374,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-28"
     },
     {
       "publisher": "latifo01/governance-brain",
@@ -405,7 +405,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Not established",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-28"
     },
     {
       "publisher": "peopleforrester/Unleash_an_Agent_Watch_It_Burn",
@@ -617,7 +617,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Known member-affiliated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-28"
     },
     {
       "publisher": "RedHatProductSecurity/prodsec-skills",
@@ -631,7 +631,7 @@
       "status": "Unverified / uncertain — not counted as verified",
       "publisher_relationship": "Known member-affiliated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-28"
     },
     {
       "publisher": "actions-marketplace-validations/sattyamjjain_agent-audit-kit",
@@ -690,7 +690,7 @@
       "last_seen": "2026-12-21"
     }
   ],
-  "updated_at": "2026-12-21T23:38:54.400515Z",
+  "updated_at": "2026-12-29T00:49:31.909553Z",
   "round_result_counts": {
     "crossref:Coalition for Secure AI": 10,
     "crossref:CoSAI agentic security": 10,
@@ -703,9 +703,15 @@
     "github:Agentic Identity and Access Management": 10,
     "github:AI Shared Responsibility Framework": 10,
     "github:Preparing Defenders of AI Systems": 10,
-    "github:The Future of Agentic Security: From Chatbots to Autonomous Swarms": 10
+    "github:The Future of Agentic Security: From Chatbots to Autonomous Swarms": 10,
+    "github:Establish Risks and Controls for the AI Supply Chain": 10,
+    "github:Project CodeGuard": 10
   },
   "last_round_result_counts": {
+    "crossref:Coalition for Secure AI": 10,
+    "crossref:CoSAI agentic security": 10,
+    "crossref:CoSAI Model Context Protocol": 10,
+    "github:Model Context Protocol (MCP) Security": 10,
     "github:Principles for Secure-by-Design Agentic Systems": 10,
     "github:AI Incident Response Framework": 10,
     "github:CoSAI Risk Map": 10,
@@ -714,10 +720,6 @@
     "github:AI Shared Responsibility Framework": 10,
     "github:Preparing Defenders of AI Systems": 10,
     "github:The Future of Agentic Security: From Chatbots to Autonomous Swarms": 10,
-    "crossref:Coalition for Secure AI": 10,
-    "crossref:CoSAI agentic security": 10,
-    "crossref:CoSAI Model Context Protocol": 10,
-    "github:Model Context Protocol (MCP) Security": 10,
     "github:Establish Risks and Controls for the AI Supply Chain": 10,
     "github:Project CodeGuard": 10
   }

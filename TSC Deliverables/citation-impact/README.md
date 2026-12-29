@@ -1,10 +1,10 @@
 # CoSAI Citation and External Impact
 
 > [!NOTE]
-> **Last updated: December 21, 2026**
+> **Last updated: December 28, 2026**
 > Snapshot generation date, not evidence that every discovery query completed.
-> **Discovery status: partial.** Current round: **12 of 14 configured queries completed**.
-> Last attempted: **2026-12-21T23:38:54.386919Z**. Last fully completed query round: **2026-12-08T05:36:13.451922Z**.
+> **Discovery status: complete.** Current round: **14 of 14 configured queries completed**.
+> Last attempted: **2026-12-29T00:49:01.607192Z**. Last fully completed query round: **2026-12-29T00:49:31.903911Z**.
 > Automated discovery does not re-verify existing sources in the verified registry.
 >
 > Configured refresh schedule: every Monday at **12:00 p.m. Eastern Time** (`America/New_York`).
@@ -473,9 +473,9 @@ The discovery log contains **245 references**: **106 verified and counted**, **4
 
 ## Unverified / uncertain discoveries
 
-**Discovery status: partial.** Last attempted: **2026-12-21T23:38:54.386919Z**. Last fully completed query round: **2026-12-08T05:36:13.451922Z**.
+**Discovery status: complete.** Last attempted: **2026-12-29T00:49:01.607192Z**. Last fully completed query round: **2026-12-29T00:49:31.903911Z**.
 
-Current round: **12 of 14 configured queries completed**. Completed queries are checkpointed and partial rounds resume on the next run.
+Current round: **14 of 14 configured queries completed**. Completed queries are checkpointed and partial rounds resume on the next run.
 
 Completion means the configured, result-capped GitHub and Crossref queries finished; it does not mean exhaustive coverage of the web or all scholarly citations.
 
@@ -502,9 +502,6 @@ There are **46 candidate references**, including retained findings from earlier 
 - See [`discovered-candidates.json`](discovered-candidates.json) for all 46 candidates.
 
 </details>
-
-**Discovery warnings:**
-- github discovery for Establish Risks and Controls for the AI Supply Chain incomplete: github cannot run within the remaining discovery budget; next permitted request: 2026-12-21T23:39:25.275865Z
 
 ## Refresh and verification
 
